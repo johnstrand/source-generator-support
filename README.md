@@ -17,11 +17,11 @@ Automated daily tracker mapping official `.NET` SDK releases and feature bands t
 <!-- SUMMARY_TABLE_START -->
 | .NET Band | Latest SDK | Support | Max NuGet (`Microsoft.CodeAnalysis.CSharp`) | SDK `AssemblyVersion` | VS / MSBuild | C# |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `11.0.1xx` | `11.0.100` | STS (active) | [`5.12.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.12.0) | `5.12.0.0` | Visual Studio 2026 (v18.12) (MSBuild `18.12.2`) | 15.0 |
-| `10.0.4xx` | `10.0.404` | LTS (active) | [`5.9.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.9.0) | `5.9.0.0` | Visual Studio 2026 (v18.11) (MSBuild `18.9.15`) | 14.0 |
+| `11.0.1xx` | `11.0.101` | STS (active) | [`5.12.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.12.0) | `5.12.0.0` | Visual Studio 2026 (v18.13) (MSBuild `18.12.4`) | 15.0 |
+| `10.0.4xx` | `10.0.405` | LTS (active) | [`5.9.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.9.0) | `5.9.0.0` | Visual Studio 2026 (v18.11) (MSBuild `18.9.25`) | 14.0 |
 | `10.0.3xx` | `10.0.303` | LTS (active) | [`5.6.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.6.0) | `5.6.0.0` | Visual Studio 2026 (v18.8) (MSBuild `18.6.14`) | 14.0 |
 | `10.0.2xx` | `10.0.204` | LTS (active) | [`5.3.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.3.0) | `5.3.0.0` | Visual Studio 2026 (v18.5) (MSBuild `18.3.3`) | 14.0 |
-| `10.0.1xx` | `10.0.115` | LTS (active) | [`5.0.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.0.0) | `5.0.0.0` | Visual Studio 2026 (v18.5) (MSBuild `18.0.37`) | 14.0 |
+| `10.0.1xx` | `10.0.116` | LTS (active) | [`5.0.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/5.0.0) | `5.0.0.0` | Visual Studio 2026 (v18.5) (MSBuild `18.0.38`) | 14.0 |
 | `9.0.3xx` | `9.0.321` | EOL (2026-11-10) | [`4.14.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/4.14.0) | `4.14.0.0` | Visual Studio 2022 (v17.14) (MSBuild `17.14.60`) | 13.0 |
 | `9.0.2xx` | `9.0.205` | EOL (2026-11-10) | [`4.13.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/4.13.0) | `4.13.0.0` | Visual Studio 2022 (v17.13) (MSBuild `17.13.25`) | 13.0 |
 | `9.0.1xx` | `9.0.124` | EOL (2026-11-10) | [`4.12.0`](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/4.12.0) | `4.12.0.0` | Visual Studio 2026 (v17.12) (MSBuild `17.12.77`) | 13.0 |
